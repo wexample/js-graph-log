@@ -4,7 +4,7 @@ git:
 global:
   name: js-graph-log
   type: javascript-package
-  version: 1.0.12
+  version: 1.0.13
 wex:
-  migration: 2
-  version: 6.0.150
+  migration: 1
+  version: 6.0.179
